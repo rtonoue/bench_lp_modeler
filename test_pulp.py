@@ -1,8 +1,8 @@
 import pulp
 import time
 
-solver = pulp.getSolver("HiGHS", timeLimit=10)
-vars, problem = pulp.LpProblem("test").fromMPS("data/fhnw-binschedule1.mps")
+solver = pulp.getSolver("HiGHS")
+vars, problem = pulp.LpProblem("test").fromMPS("data/neos-3025225.mps")
 print("Start solving")
 t0 = time.time()
 # solution = problem.solve(pulp.PULP_CBC_CMD(timeLimit=10))
