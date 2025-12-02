@@ -1,0 +1,13 @@
+[project]
+name = "bench-lp-modeler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "highspy>=1.12.0",
+    "mip>=1.15.0",
+    "ortools>=9.14.6206",
+    "pulp>=3.3.0",
+    "pyomo>=6.9.5",
+]
